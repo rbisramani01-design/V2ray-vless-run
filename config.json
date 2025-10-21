@@ -1,0 +1,51 @@
+{
+		"inbounds": [],
+		"outbounds": [
+				{
+						"mux": {
+								"enabled": false
+						},
+						"protocol": "vless",
+						"settings": {
+								"vnext": [
+										{
+												"address": "216.58.212.131",
+												"port": 443,
+												"users": [
+														{
+																"encryption": "none",
+																"id": "2fb7caa3-d3ef-4c08-bea2-0676b4c1b8fe",
+																"level": 8
+														}
+												]
+										}
+								]
+						},
+						"streamSettings": {
+								"network": "ws",
+								"security": "tls",
+								"tlsSettings": {
+										"allowInsecure": true,
+										"serverName": "test-591238937723.europe-west1.run.app"
+								},
+								"wsSettings": {
+										"headers": {
+												"Host": "test-591238937723.europe-west1.run.app"
+										},
+										"path": "/Telegram/@w2ilwe/@x_3_o_x"
+								}
+						},
+						"tag": "VLESS"
+				}
+		],
+		"policy": {
+				"levels": {
+						"8": {
+								"connIdle": 300,
+								"downlinkOnly": 1,
+								"handshake": 4,
+								"uplinkOnly": 1
+						}
+				}
+		}
+}
